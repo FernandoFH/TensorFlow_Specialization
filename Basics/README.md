@@ -1,7 +1,9 @@
-#### python -m jupyterlab
-
-### Numerical Algorithms for Computing & ML
+#### Numerical Algorithms for Computing & ML
 
 - Fall 2025 | [Playlist](https://www.youtube.com/playlist?list=PLQ3UicqQtfNsivZX5TmUAoUkkBqFT8aOL)
 
-### Lecture 1: Introduction, number systems
+#### Lecture 1: Introduction, number systems
+
+```
+python -m jupyterlab
+```
