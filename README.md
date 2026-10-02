@@ -1,12 +1,13 @@
-# Mathematics for Machine Learning and Data Science Specialization
+# TensorFlow, Machine Learning & AI Engineering
 
 | Repositorios                                                                                   |
 | ---------------------------------------------------------------------------------------------- |
 | [Basics](./Basics/README.md)                                                                   |
 | [AI for Everyone](./AI_For_Everyone/README.md)                                                 |
-| [TensorFlow Professional Developer](./TensorFlow_Professional_Developer_Certificate/README.md) |
+| [TensorFlow Professional Developer](./TensorFlow_Professional/README.md)                       |
 | [Data Analytics Professional](./Data_Analytics_Professional/README.md)                         |
 | [Machine Learning Specialization](./Machine_Learning_Specialization/README.md)                 |
+| [GCP AI Infrastructure](./GCP_AI_Infrastructure/README.md)                                     |
 | [NVIDIA Learning Paths](./NVIDIA_Learning_Paths/README.md)                                     |
 
 ---
@@ -118,6 +119,7 @@ III) Advanced Machine Learning with TensorFlow on Google Cloud Platform Speciali
 - Agent Design Patterns
 - AI Recommender Systems
 - AI Systems Performance Engineering
+- Designing AI Systems
 - Building AI Agents with LLMs, RAG, and Knowledge Graphs
 - Building Agentic AI Systems
 - Building Applications with AI Agents
