@@ -15,3 +15,13 @@
 ### 2. AI Infrastructure: Cloud GPUs
 
 ### 3. AI Infrastructure: Cloud TPUs
+
+
+### AI Infrastructure: Deployment, Networking, and Storage Specialization
+https://www.coursera.org/organizations/centro-graduados/specializations/ai-infrastructure-deployment-networking-and-storage
+
+### AI Infrastructure: Orchestration and Automation
+https://www.coursera.org/organizations/centro-graduados/learn/ai-infrastructure-orchestration-and-automation
+
+### 
+

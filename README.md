@@ -1,14 +1,16 @@
 # TensorFlow, Machine Learning & AI Engineering
 
-| Repositorios                                                                                   |
-| ---------------------------------------------------------------------------------------------- |
-| [Basics](./Basics/README.md)                                                                   |
-| [AI for Everyone](./AI_For_Everyone/README.md)                                                 |
-| [TensorFlow Professional Developer](./TensorFlow_Professional/README.md)                       |
-| [Data Analytics Professional](./Data_Analytics_Professional/README.md)                         |
-| [Machine Learning Specialization](./Machine_Learning_Specialization/README.md)                 |
-| [GCP AI Infrastructure](./GCP_AI_Infrastructure/README.md)                                     |
-| [NVIDIA Learning Paths](./NVIDIA_Learning_Paths/README.md)                                     |
+| Repositorios                                                                   |
+| ------------------------------------------------------------------------------ |
+| [Basics](./Basics/README.md)                                                   |
+| [AI for Everyone](./AI_For_Everyone/README.md)                                 |
+| [TensorFlow Professional Developer](./TensorFlow_Professional/README.md)       |
+| [Data Analytics Professional](./Data_Analytics_Professional/README.md)         |
+| [Machine Learning Specialization](./Machine_Learning_Specialization/README.md) |
+| [GCP AI Infrastructure](./GCP_AI_Infrastructure/README.md)                     |
+| [NVIDIA Learning Paths](./NVIDIA_Learning_Paths/README.md)                     |
+| [AI Engineering](./AI_Engineering/README.md)                                   |
+| [Stanford.edu](./Stanford.edu/)                                                |
 
 ---
 
@@ -83,39 +85,8 @@ III) Advanced Machine Learning with TensorFlow on Google Cloud Platform Speciali
 
 <!--End of table-->
 
-### AI Engineer
+### Books
 
-1. Fundamentos de Ingeniería​
-2. Trabaja con LLMs​
-3. RAGs (Retrieval-Augmented Generation)​
-4. Diseño de Sistemas​
-5. Observabilidad y Testing
-6. Despliegue​o.
-7. Seguridad y Compliance​
-
-
-・RAG
-• Embeddings
-• Vector Databases
-• MCP
-• Function Calling
-• Tool Calling
-• Context Windows
-• Prompt Engineering
-• AI Agents
-• Agentic Workflows
-• Memory Systems
-• Model Context Protocol (MCP)
-• Structured Outputs
-• Tokenization
-• Hallucinations
-• Fine-Tuning vs RAG
-• Latency Optimization
-• Eval Frameworks
-• Guardrails
-• Streaming Responses
-
-### Books 
 - Agent Design Patterns
 - AI Recommender Systems
 - AI Systems Performance Engineering
@@ -123,13 +94,37 @@ III) Advanced Machine Learning with TensorFlow on Google Cloud Platform Speciali
 - Building AI Agents with LLMs, RAG, and Knowledge Graphs
 - Building Agentic AI Systems
 - Building Applications with AI Agents
-- Building Reliable AI Systems 
-- Spec-Driven Development 
- 
+- Building Reliable AI Systems
+- Spec-Driven Development
 
 - Introducing MLOps
 - Practical MLOps
 - MLOps with Databricks
 
 https://jorditorresbcn.github.io/supercomputing-for-ai-book/
+
 - Supercomputing-for-ai
+
+### Agent Engineering
+
+- Build an AI Agent (From Scratch)
+- AI Agents and Applications
+- Agent Design Patterns
+- AI Agents in Action, Second Edition
+
+### Infrastructure Fundamentals
+
+- NVIDIA GPU Infrastructure Fundamentals: A structured guide to NVIDIA GPU infrastructure, from CUDA to production operations
+
+- Designing NVIDIA AI Infrastructure: GPU compute, networking, orchestration, and security in NVIDIA's stack, explained
+
+- The Nvidia Way: Jensen Huang and the Making of a Tech Giant
+
+→ **Level 1: AI Infrastructure Fundamentals**
+Learn cloud computing, DevOps, GPU infrastructure, Kubernetes, LLM deployment, and machine learning workloads.
+
+→ **Level 2: Understanding Inference**
+Explore transformer architecture, prefill and decode, KV cache management, vLLM, SGLang, TensorRT-LLM, and large language model serving.
+
+→ **Level 3: Optimizing Inference**
+Master continuous batching, speculative decoding, quantization, parallelism, inference benchmarking, latency optimization, and GPU utilization.
