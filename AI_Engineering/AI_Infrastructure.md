@@ -1,0 +1,15 @@
+##### The Future of AI Infrastructure
+
+- Google Cloud Tech - [Youtube](https://www.youtube.com/watch?v=pabDkNR7jIs)
+
+---
+
+##### AI Infrastructure Explained (GPUs, vLLM, and LLM-D)
+
+- KodeKloud - [Youtube](https://www.youtube.com/watch?v=hBzUokVYQkI)
+
+---
+
+##### Curso Completo de Centros de Datos de IA (Masterclass 2026)
+
+- [Youtube](https://www.youtube.com/watch?v=lQ3ZPAb6Mog)
