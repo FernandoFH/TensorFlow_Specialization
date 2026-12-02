@@ -8,12 +8,11 @@ Lecture 1 - Transformers
 
 # Stanford CME295 Transformers & LLMs | Autumn 2025
 
-> [!info] Datos del curso
+> [!info] Course Info
 >
 > - **Categoría:** IA Engineering
 > - **Plataforma:** YouTube (Stanford Online) · [Syllabus oficial](https://cme295.stanford.edu/syllabus/2025/)
 > - **Link:** https://www.youtube.com/watch?v=114i2Kz-LZA
-> - **Costo:** Gratis
 > - **Instructores:** Afshine Amidi & Shervine Amidi
 
 ## Clases

@@ -13,3 +13,9 @@
 ##### Curso Completo de Centros de Datos de IA (Masterclass 2026)
 
 - [Youtube](https://www.youtube.com/watch?v=lQ3ZPAb6Mog)
+
+---
+
+##### 5 AI Infrastructure Projects You MUST BUILD Before 2026 Ends!
+
+- [Youtube](https://www.youtube.com/watch?v=CRYLJH-myKE)

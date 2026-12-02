@@ -128,3 +128,18 @@ Explore transformer architecture, prefill and decode, KV cache management, vLLM,
 
 → **Level 3: Optimizing Inference**
 Master continuous batching, speculative decoding, quantization, parallelism, inference benchmarking, latency optimization, and GPU utilization.
+
+---
+
+1. MLOps Engineer – [cloud.google.com/resources/mlop…](https://cloud.google.com/resources/mlops-whitepaper)
+2. Forward-Deployed Engineer – fastapi.tiangolo.com
+3. LLM Engineer – [huggingface.co/learn/llm-cour…](https://huggingface.co/learn/llm-course/chapter1/1)
+4. AI Agent Engineer – [developers.openai.com/api/docs/guide…](https://developers.openai.com/api/docs/guides/agents/sdk)
+5. Cybersecurity Engineer – [owasp.org/www-project-to…](https://owasp.org/projects/top-ten)
+6. AI Systems Engineer – docs.nvidia.com/cuda/
+7. AI Engineer – [developers.google.com/machine-learni…](https://developers.google.com/machine-learning/crash-course)
+8. AI/ML Infrastructure Engineer – kubernetes.io/docs/
+9. Compilers & Low-Level Performance Engineer – llvm.org/docs/
+10. AI Solutions Engineer – cloud.google.com/architecture
+11. AI Platform Engineer – kubeflow.org/docs/
+12. Inference Engineer – [docs.vllm.ai](https://docs.vllm.ai/en/latest/)
