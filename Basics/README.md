@@ -7,3 +7,24 @@
 ```
 python -m jupyterlab
 ```
+
+##### Platzi
+
+- [ ] RAG
+- [ ] Auth 1
+- [ ] Auth 2
+- [ ] Serverless
+- [ ] K6
+- [ ] DevOps
+- [ ] LLM
+- [ ] MCP
+- [ ] N8N
+- [ ] ElasticShearch
+
+---
+
+##### Deeplearning.ai
+
+- [ ] Pair Programming with a Large Language Model
+
+- [ ] Fine Tuning
