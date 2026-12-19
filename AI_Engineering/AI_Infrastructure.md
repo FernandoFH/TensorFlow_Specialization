@@ -19,3 +19,9 @@
 ##### 5 AI Infrastructure Projects You MUST BUILD Before 2026 Ends!
 
 - [Youtube](https://www.youtube.com/watch?v=CRYLJH-myKE)
+
+---
+
+##### AI Infrastructure Full Course 🔥 Zero to Hero Roadmap
+
+- [Youtube](https://www.youtube.com/watch?v=sxhHMAaRvXI&list=PLvxNzvnP4ednnlga2rzhyKUbr3VjU9Mnu&index=5)
