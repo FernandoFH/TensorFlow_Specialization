@@ -15,6 +15,7 @@ Notes and follow-up on Stanford courses regarding AI, LLMs, and agents.
 | [CME295 — Transformers & LLMs](CME295_Transformers_LLM.md)              | Transformers, LLMs, training, tuning, reasoning          | Autumn 2025 | [Syllabus](https://cme295.stanford.edu/syllabus/2025/) · [YouTube](https://www.youtube.com/watch?v=114i2Kz-LZA)     |
 | [CS329A — Self-Improving AI Agents](CS329A_Self_Improving_AI_Agents.md) | Self-improving AI agents, learning from interaction      | Spring 2026 | [Web](https://cs329a.stanford.edu/) · [YouTube](https://www.youtube.com/playlist?list=PLangBM27OtEA)                |
 | [CS229 — Machine Learning ](CS229_Machine_Learning.md)                  | Machine Learning                                         | Spring 2026 | [Web](https://cs229.stanford.edu/index.html-spr26) · [YouTube](https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw) |
+| [CS312 — Deep Learning Alchemy](CS312_Deep_Learning_Alchemy.md)         | Deep learning por experimentación y predicción           | Autumn 2026 | [Web](https://deep-learning-alchemy.github.io/) · [Playlist](https://www.youtube.com/playlist?list=PLXRTcAYPI4AU)   |
 
 ## Descripción
 
@@ -24,3 +25,4 @@ Notes and follow-up on Stanford courses regarding AI, LLMs, and agents.
 - **CS336 — Language Modeling from Scratch** · Modelado de lenguaje construido desde cero.
 - **CME295 — Transformers & LLMs** · 9 lecciones que cubren transformers, modelos basados en transformers, LLMs, entrenamiento, tuning (RLHF, DPO), reasoning (GRPO), agentes, evaluación y tendencias actuales. Impartido por Afshine & Shervine Amidi.
 - **CS329A — Self-Improving AI Agents** · Agentes de IA que aprenden de la interacción y se auto-mejoran. Impartido por Percy Liang.
+- **CS312 — Deep Learning Alchemy** · El dominio del deep learning por experimentación práctica y la capacidad de predecir resultados de experimentos (pre-training a pequeña escala con el transformer "d8", optimización, arquitectura, generalización). Impartido por Tatsunori Hashimoto & Suhas Kotha.
